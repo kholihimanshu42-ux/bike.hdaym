@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bike World Store</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- LOADER -->
+
+  <div id="loader">
+
+    <video autoplay muted loop id="loaderVideo">
+
+      <source
+        src="https://cdn.coverr.co/videos/coverr-sports-bike-1568086154892?download=1080p"
+        type="video/mp4">
+
+    </video>
+
+    <div class="loaderContent">
+
+      <h1>BIKE WORLD</h1>
+
+      <p>Loading Racing Machines...</p>
+
+    </div>
+
+  </div>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1>BIKE WORLD STORE</h1>
+
+    <input type="text" id="search" placeholder="Search Bikes & Cars">
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <video autoplay muted loop>
+
+      <source
+        src="https://cdn.coverr.co/videos/coverr-night-race-1568085029434?download=1080p"
+        type="video/mp4">
+
+    </video>
+
+    <div class="overlay">
+
+      <h2>RIDE YOUR DREAM</h2>
+
+      <p>Premium Sports Bikes & Luxury Cars</p>
+
+    </div>
+
+  </section>
+
+  <!-- VEHICLES -->
+
+  <section>
+
+    <h2 class="title">PREMIUM COLLECTION</h2>
+
+    <div class="container" id="container"></div>
+
+  </section>
+
+  <!-- DETAILS POPUP -->
+
+  <div class="popup" id="popup">
+
+    <div class="popupContent">
+
+      <span id="closeBtn">✖</span>
+
+      <img id="popupImage">
+
+      <h2 id="popupTitle"></h2>
+
+      <p id="popupPrice"></p>
+
+      <p id="popupMileage"></p>
+
+      <p id="popupSpeed"></p>
+
+      <p id="popupEngine"></p>
+
+      <button id="buyBtn">Buy Now</button>
+
+    </div>
+
+  </div>
+
+  <!-- ORDER POPUP -->
+
+  <div class="orderPopup" id="orderPopup">
+
+    <div class="orderContent">
+
+      <h2>Confirm Order</h2>
+
+      <input type="text" id="name" placeholder="Enter Name">
+
+      <input type="text" id="phone" placeholder="Phone Number">
+
+      <textarea id="address" placeholder="Enter Address"></textarea>
+
+      <button id="confirmOrder">Place Order</button>
+
+      <p id="success"></p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
